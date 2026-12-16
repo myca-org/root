@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MYCA. Independent Holding Company</title>
-  <meta name="description" content="MYCA is an independent parent company founded by Shel." />
+  <title>MYCA &middot; Founded by Shel</title>
+  <meta name="description" content="MYCA is an independent company founded by Shel." />
   <meta name="theme-color" content="#000000" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,22 +18,20 @@
     <!-- Slide 1: Cover -->
     <header id="top" class="slide cover" data-slide>
       <div class="container cover-inner slide-stage">
-        <div class="meta-bar grid-4">
-          <div class="meta-col cover-stagger" style="--stagger: 0">
-            <span class="meta-primary">MYCA</span>
-          </div>
-          <div class="meta-col cover-stagger" style="--stagger: 1">
-            <span class="meta-primary">Parent Company</span>
-          </div>
-          <div class="meta-col cover-stagger" style="--stagger: 2">
+        <nav class="cover-nav cover-stagger" style="--stagger: 0" aria-label="Primary">
+          <div class="cover-meta">
             <span class="meta-primary">Founded by Shel</span>
-            <span class="meta-secondary">12/15/2026</span>
+            <span class="meta-dot" aria-hidden="true">&middot;</span>
+            <span class="meta-secondary">2026</span>
           </div>
-        </div>
+          <div class="cover-links">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#thread" class="nav-link">Thread</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </div>
+        </nav>
 
-        <div class="cover-spacer" aria-hidden="true"></div>
-
-        <div class="cover-bottom">
+        <div class="cover-hero">
           <div class="cover-lockup" aria-label="MYCA">
             <svg class="lockup-mark" viewBox="0 0 350 190" fill="none" aria-hidden="true">
               <g transform="translate(-46 -92)" fill="currentColor">
@@ -44,6 +42,16 @@
             </svg>
             <h1 class="lockup-word">MYCA</h1>
           </div>
+          <p class="cover-tagline cover-stagger" style="--stagger: 2">
+            Building enduring companies from day one.
+          </p>
+        </div>
+
+        <div class="cover-footer cover-stagger" style="--stagger: 3">
+          <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+            <span>Scroll</span>
+            <span class="scroll-arrow" aria-hidden="true">&darr;</span>
+          </a>
         </div>
       </div>
     </header>
@@ -54,7 +62,10 @@
         <div class="center-stage slide-stage">
           <span class="eyebrow">About</span>
           <p class="center-statement">
-            MYCA is an independent parent company founded by Shel, built to house small, enduring businesses over time.
+            I&rsquo;m Shel. I started MYCA to build companies that grow far beyond day one.
+          </p>
+          <p class="center-sub about-sub">
+            Right now it&rsquo;s early&mdash;one founder and a first product in motion. The vision is much bigger: an independent company built to launch, own, and scale ambitious businesses for decades.
           </p>
         </div>
       </div>
@@ -89,12 +100,11 @@
             A B2B CRM around WhatsApp and direct messaging.
           </p>
           <div class="thread-actions">
-            <a href="http://localhost:3000/" data-thread-link="/" class="text-link">
-              <span>Visit MYCA Thread</span>
-              <span class="link-arrow" aria-hidden="true">&rarr;</span>
+            <a href="http://localhost:3000/dashboard" data-thread-link="/dashboard" class="btn btn-outline">
+              Dashboard
             </a>
-            <a href="http://localhost:3000/dashboard" data-thread-link="/dashboard" class="text-link muted-action">
-              <span>Dashboard</span>
+            <a href="http://localhost:3000/" data-thread-link="/" class="btn btn-solid">
+              Visit MYCA Thread
             </a>
           </div>
         </div>
@@ -107,7 +117,7 @@
         <div class="center-stage slide-stage">
           <span class="eyebrow">Contact</span>
           <p class="center-statement">
-            Reach Shel directly.
+            Reach me directly.
           </p>
           <div class="contact-actions">
             <a href="mailto:shelden.myca@gmail.com" class="text-link">
@@ -116,7 +126,6 @@
             </a>
             <button type="button" class="text-link muted-action" data-copy-email="shelden.myca@gmail.com">Copy</button>
           </div>
-          <p class="quiet-colophon">MYCA &middot; 2026</p>
         </div>
       </div>
     </section>
