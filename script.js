@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
-  // When served via myca-thread (/myca), route directly to same-origin paths
+  // Route Thread links to same-origin paths when served via the /myca proxy;
+  // otherwise keep the production https://thread.myca.one links from index.html.
   if (window.location.pathname.startsWith('/myca')) {
     document.querySelectorAll('[data-thread-link]').forEach((link) => {
       const target = link.getAttribute('data-thread-link') || '/dashboard';
